@@ -1,0 +1,11 @@
+AstroClean AI  |  HMonster'z  |  input: synthetic test frame 480x480
+[1/4] calibrate     ok  267 hot pixels fixed, vignette flattened
+[2/4] remove_trail  ok  1 trail found (theta=-66 deg), 4726 px filled
+[3/4] flatten_glow  ok  6-term surface fitted, sky background flat
+[4/4] denoise       ok  wavelet shrinkage, stars protected
+TRUST REPORT
+  star flux kept   : 100.0 %
+  new stars added  : 0
+  noise RMS        : 0.098 -> 0.015  (6.5x lower)
+  PSNR             : 22.3 -> 35.5 dB
+  SSIM             : 0.24 -> 0.90
